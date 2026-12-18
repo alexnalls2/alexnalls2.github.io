@@ -1,0 +1,840 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51漫画网cc羞sss_在线漫画阅读社区_漫画导航与二次元资讯</title>
+<meta name="description" content="51漫画网cc羞sss漫画阅读品牌站，提供热门在线漫画导航、二次元资讯解析、主题书单与社区互动，帮助用户高效找到想看的漫画内容。">
+<meta name="keywords" content="51漫画网,cc羞sss,在线漫画,漫画导航,二次元资讯">
+<meta name="author" content="51漫画网cc羞sss">
+<meta property="og:title" content="51漫画网cc羞sss_在线漫画阅读社区_漫画导航与二次元资讯">
+<meta property="og:description" content="51漫画网cc羞sss品牌官方网站，聚合热门在线漫画导航、二次元资讯与主题书单，内容清晰、浏览顺畅。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b4bff;
+  --brand-2:#ff5f8f;
+  --brand-3:#12b8a6;
+  --ink:#1b1d2b;
+  --ink-2:#43465c;
+  --line:#dfe2f2;
+  --bg:#f6f7fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(27,29,43,.08);
+  --max:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit}
+:focus-visible{outline:3px solid rgba(91,75,255,.45);outline-offset:2px;border-radius:8px}
+::selection{background:rgba(91,75,255,.18)}
+
+.wrap{width:min(92%,var(--max));margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.65rem 0}
+.logo{
+  font-weight:800;font-size:1.25rem;letter-spacing:.5px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  white-space:nowrap;
+}
+.logo span{font-size:.72rem;color:var(--ink-2);font-weight:600;-webkit-text-fill-color:var(--ink-2);margin-left:.35rem}
+.nav{margin-left:auto;display:flex;align-items:center;gap:.15rem}
+.nav a{
+  padding:.45rem .7rem;border-radius:999px;font-size:.92rem;color:var(--ink-2);
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(91,75,255,.1);color:var(--brand)}
+.nav-toggle{
+  display:none;margin-left:auto;width:44px;height:40px;border:1px solid var(--line);
+  background:#fff;border-radius:10px;cursor:pointer;position:relative;
+}
+.nav-toggle i,.nav-toggle i::before,.nav-toggle i::after{
+  position:absolute;left:50%;top:50%;width:20px;height:2px;background:var(--ink);
+  transform:translate(-50%,-50%);border-radius:2px;transition:.25s;
+}
+.nav-toggle i::before,.nav-toggle i::after{content:"";transform:translate(-50%,-8px)}
+.nav-toggle i::after{transform:translate(-50%,6px)}
+.nav-toggle[aria-expanded="true"] i{background:transparent}
+.nav-toggle[aria-expanded="true"] i::before{transform:translate(-50%,-50%) rotate(45deg)}
+.nav-toggle[aria-expanded="true"] i::after{transform:translate(-50%,-50%) rotate(-45deg)}
+
+.header-search{position:relative;display:none}
+.header-search input{
+  width:190px;padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;
+  background:#f9faff;color:var(--ink);
+}
+.header-search input::placeholder{color:#9aa0bd}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(60% 80% at 88% 10%,rgba(255,95,143,.18),transparent 60%),
+    radial-gradient(50% 70% at 5% 20%,rgba(18,184,166,.16),transparent 60%),
+    linear-gradient(180deg,#ffffff 0%,#f2f3fd 100%);
+  border-bottom:1px solid var(--line);
+}
+.hero-inner{
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;
+  padding:3.4rem 0 3.2rem;
+}
+.kicker{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.8rem;font-weight:700;color:var(--brand);
+  background:rgba(91,75,255,.1);padding:.32rem .8rem;border-radius:999px;
+}
+.hero h1{
+  font-size:clamp(1.7rem,3.6vw,2.6rem);line-height:1.3;margin:.9rem 0 .8rem;
+  letter-spacing:.3px;
+}
+.hero h1 em{
+  font-style:normal;background:linear-gradient(90deg,var(--brand),var(--brand-2));
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;margin:0 0 1.4rem;max-width:36em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .25s,background .25s;
+}
+.btn-primary{background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;box-shadow:0 8px 20px rgba(91,75,255,.28)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(91,75,255,.34)}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover{border-color:var(--brand);color:var(--brand);transform:translateY(-2px)}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.8rem;flex-wrap:wrap}
+.hero-stats b{display:block;font-size:1.35rem;color:var(--brand)}
+.hero-stats span{font-size:.82rem;color:var(--ink-2)}
+.hero-visual{position:relative}
+.hero-visual img{
+  border-radius:22px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%;
+}
+.float-card{
+  position:absolute;left:-14px;bottom:-18px;background:#fff;border-radius:14px;
+  padding:.7rem .95rem;box-shadow:var(--shadow);display:flex;gap:.6rem;align-items:center;
+  font-size:.82rem;border:1px solid var(--line);
+}
+.float-card .dot{width:10px;height:10px;border-radius:50%;background:var(--brand-3)}
+
+/* section base */
+section{padding:3rem 0}
+.section-head{max-width:760px;margin-bottom:1.6rem}
+.section-head h2{font-size:clamp(1.3rem,2.4vw,1.75rem);margin:0 0 .5rem}
+.section-head p{color:var(--ink-2);margin:0;font-size:.96rem}
+
+/* filter */
+.filter-bar{
+  display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem;
+}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink-2);font-size:.86rem;cursor:pointer;transition:.25s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.active{background:linear-gradient(90deg,var(--brand),var(--brand-2));color:#fff;border-color:transparent}
+.search-box{
+  margin-left:auto;display:flex;align-items:center;gap:.4rem;background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:.32rem .5rem .32rem .9rem;
+}
+.search-box input{border:0;background:transparent;outline:0;min-width:150px;color:var(--ink)}
+
+/* cards */
+.grid{
+  display:grid;gap:1.15rem;
+  grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(91,75,255,.35)}
+.card-media{position:relative;aspect-ratio:16/10;overflow:hidden;background:#e9ebf7}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.badge{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(27,29,43,.72);color:#fff;
+  font-size:.72rem;padding:.2rem .6rem;border-radius:999px;backdrop-filter:blur(4px);
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.02rem;line-height:1.5}
+.card-body p{margin:0;font-size:.86rem;color:var(--ink-2)}
+.card-meta{display:flex;gap:.5rem;flex-wrap:wrap;font-size:.75rem;color:#7a7f99}
+.tag{background:rgba(12,184,166,.12);color:#0a8b7e;padding:.12rem .5rem;border-radius:6px}
+.card-foot{
+  margin-top:auto;display:flex;gap:.5rem;align-items:center;padding-top:.6rem;
+  border-top:1px dashed var(--line);
+}
+.icon-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .7rem;
+  font-size:.78rem;color:var(--ink-2);cursor:pointer;transition:.25s;display:inline-flex;gap:.3rem;align-items:center;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand)}
+.icon-btn.liked{background:rgba(255,95,143,.14);border-color:var(--brand-2);color:#d6316a}
+.icon-btn.saved{background:rgba(18,184,166,.14);border-color:var(--brand-3);color:#0a8b7e}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.2rem;border:1px dashed var(--line);
+  border-radius:var(--radius);color:var(--ink-2);background:#fff;
+}
+
+/* news */
+.news-layout{display:grid;grid-template-columns:1.6fr 1fr;gap:1.4rem}
+.news-list{display:flex;flex-direction:column;gap:1rem}
+.news-item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem;
+  display:grid;grid-template-columns:1fr auto;gap:1rem;align-items:start;transition:.28s;
+}
+.news-item:hover{border-color:rgba(91,75,255,.4);box-shadow:var(--shadow)}
+.news-item h3{margin:0 0 .4rem;font-size:1.05rem}
+.news-item p{margin:0;color:var(--ink-2);font-size:.88rem}
+.news-item time{font-size:.76rem;color:#7a7f99;white-space:nowrap}
+.aside-card{
+  background:linear-gradient(160deg,#ffffff,#f4f5ff);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.2rem;
+}
+.aside-card h3{margin:0 0 .6rem;font-size:1.05rem}
+.rank{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.55rem}
+.rank li{display:flex;gap:.6rem;font-size:.9rem;color:var(--ink-2);align-items:baseline}
+.rank b{color:var(--brand);font-size:.85rem;min-width:1.4em}
+
+/* guide */
+.guide-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.15rem}
+.guide-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:.28s;position:relative;overflow:hidden;
+}
+.guide-card::after{
+  content:"";position:absolute;inset:auto -20px -20px auto;width:90px;height:90px;border-radius:50%;
+  background:radial-gradient(circle,rgba(91,75,255,.14),transparent 70%);
+}
+.guide-card:hover{border-color:rgba(91,75,255,.4);box-shadow:var(--shadow);transform:translateY(-4px)}
+.guide-card h3{margin:.2rem 0 .5rem;font-size:1.02rem}
+.guide-card p{margin:0;font-size:.88rem;color:var(--ink-2)}
+.num{
+  display:inline-flex;width:34px;height:34px;border-radius:10px;align-items:center;justify-content:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-weight:800;font-size:.9rem;
+}
+
+/* faq */
+.faq{display:flex;flex-direction:column;gap:.7rem}
+details{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:.2rem .2rem;
+  transition:.25s;
+}
+details[open]{border-color:rgba(91,75,255,.45);box-shadow:var(--shadow)}
+summary{
+  cursor:pointer;padding:.85rem 1.05rem;font-weight:700;font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--brand);font-weight:800;font-size:1.1rem;transition:.25s}
+details[open] summary::after{content:"−"}
+details .faq-body{padding:0 1.05rem 1rem;color:var(--ink-2);font-size:.9rem}
+
+/* community */
+.community{
+  background:linear-gradient(135deg,#ffffff,#f0f1ff 60%,#eefaf8);
+  border-top:1px solid var(--line);border-bottom:1px solid var(--line);
+}
+.comm-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.4rem;align-items:center}
+.comm-panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.comm-panel h3{margin:0 0 .5rem}
+.comm-panel p{color:var(--ink-2);font-size:.9rem;margin:0 0 1rem}
+.actions-row{display:flex;flex-wrap:wrap;gap:.6rem}
+.toast{
+  position:fixed;left:50%;bottom:28px;transform:translate(-50%,20px);
+  background:rgba(27,29,43,.94);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.86rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* footer */
+.site-footer{background:#1b1d2b;color:#c9cde0;padding:2.6rem 0 1.6rem;margin-top:0}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;margin:0 0 .7rem;font-size:.95rem}
+.site-footer a{color:#c9cde0;font-size:.86rem;display:block;padding:.18rem 0;transition:.25s}
+.site-footer a:hover{color:#fff}
+.site-footer p{font-size:.85rem;color:#a7acc6;margin:.4rem 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.1);margin-top:1.6rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8f94ad;
+}
+.back-top{
+  position:fixed;right:18px;bottom:22px;width:46px;height:46px;border-radius:50%;
+  border:0;background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;
+  cursor:pointer;box-shadow:0 8px 20px rgba(91,75,255,.35);opacity:0;pointer-events:none;
+  transition:.3s;z-index:60;font-size:1.05rem;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.6rem;padding:2.4rem 0 2.2rem}
+  .hero-visual{order:-1}
+  .float-card{left:auto;right:12px;bottom:-14px}
+  .news-layout{grid-template-columns:1fr}
+  .comm-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    position:absolute;left:0;right:0;top:100%;flex-direction:column;align-items:stretch;
+    background:#fff;border-bottom:1px solid var(--line);padding:.6rem .8rem 1rem;
+    display:none;box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem;border-radius:10px}
+  .nav-toggle{display:block}
+  .section{padding:2.2rem 0}
+  section{padding:2.2rem 0}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{min-width:0;width:100%}
+  .news-item{grid-template-columns:1fr}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(210px,1fr))}
+  .hero-stats{gap:1.1rem}
+}
+@media (max-width:520px){
+  .grid{grid-template-columns:1fr 1fr;gap:.8rem}
+  .card-body{padding:.75rem .8rem .85rem}
+  .card-body h3{font-size:.94rem}
+  .card-body p{font-size:.8rem}
+  .footer-grid{grid-template-columns:1fr}
+  .hero-actions .btn{flex:1}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top">51漫画网cc羞sss<span>品牌站</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航" aria-controls="mainNav" aria-expanded="false"><i></i></button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <a href="#hot">热门推荐</a>
+      <a href="#news">漫画资讯</a>
+      <a href="#guide">阅读指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#community">社区互动</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="kicker">漫画阅读品牌站 · 2026</span>
+        <h1>51漫画网cc羞sss，让每一次<em>漫画阅读</em>都更顺畅</h1>
+        <p class="lead">51漫画网cc羞sss是一个面向漫画爱好者的线上阅读与导航品牌。我们整理热门题材、更新动态与阅读技巧，用清晰的结构和稳定的浏览体验，帮助读者快速找到值得追读的作品，也在交流中理解作品背后的叙事与画风。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#hot">查看热门推荐</a>
+          <a class="btn btn-ghost" href="#guide">阅读指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>320+</b><span>整理书单与专题</span></div>
+          <div><b>18</b><span>常见题材分类</span></div>
+          <div><b>每日</b><span>更新资讯与解析</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe?auto=format&fit=crop&w=900&q=70" alt="51漫画网cc羞sss品牌站首页展示的漫画阅读场景插画" loading="eager">
+        <div class="float-card"><span class="dot"></span>今日推荐书单已更新</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="hot">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>热门漫画推荐与题材筛选</h2>
+        <p>在51漫画网cc羞sss的热门推荐区，可以按题材快速筛选内容，也可以直接输入关键词检索。每一张卡片都标注了题材、节奏与适合的读者类型，点击右侧按钮可点赞或收藏，方便稍后继续阅读。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="chip active" data-cat="all">全部</button>
+        <button class="chip" data-cat="热血">热血冒险</button>
+        <button class="chip" data-cat="恋爱">恋爱日常</button>
+        <button class="chip" data-cat="悬疑">悬疑推理</button>
+        <button class="chip" data-cat="治愈">治愈生活</button>
+        <div class="search-box">
+          <input type="search" id="cardSearch" placeholder="搜索漫画或题材" aria-label="搜索漫画或题材">
+        </div>
+      </div>
+
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="热血" data-name="星轨少年团 热血冒险 少年成长">
+          <div class="card-media">
+            <span class="badge">热血冒险</span>
+            <img src="https://images.unsplash.com/photo-1541562232579-512a21360020?auto=format&fit=crop&w=700&q=70" alt="星轨少年团热血冒险漫画封面与少年角色设定" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>星轨少年团</h3>
+            <p>少年们在星际航线中并肩成长，以团队协作与自我突破为主线，画风明亮、节奏紧凑，适合喜欢少年成长题材的读者。</p>
+            <div class="card-meta"><span class="tag">连载中</span><span>成长 / 冒险</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="128">♥ 128</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="恋爱" data-name="放学后的第七教室 恋爱日常 校园">
+          <div class="card-media">
+            <span class="badge">恋爱日常</span>
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=700&q=70" alt="放学后的第七教室校园恋爱漫画人物插画" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>放学后的第七教室</h3>
+            <p>以校园社团为舞台的日常群像，细腻刻画少年少女在相处中的微妙心情，适合在傍晚安静阅读。</p>
+            <div class="card-meta"><span class="tag">已完结</span><span>校园 / 治愈</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="96">♥ 96</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="悬疑" data-name="雾港谜案录 悬疑推理 都市">
+          <div class="card-media">
+            <span class="badge">悬疑推理</span>
+            <img src="https://images.unsplash.com/photo-1519638399535-1b036603ac77?auto=format&fit=crop&w=700&q=70" alt="雾港谜案录悬疑推理漫画中的都市雨夜场景" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>雾港谜案录</h3>
+            <p>线索层层递进的城市推理故事，画面构图讲究，适合偏好逻辑推演与氛围营造的读者。</p>
+            <div class="card-meta"><span class="tag">连载中</span><span>推理 / 都市</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="74">♥ 74</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="治愈" data-name="面包店的午后 治愈生活 美食">
+          <div class="card-media">
+            <span class="badge">治愈生活</span>
+            <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="面包店的午后治愈系漫画中的烘焙面包特写" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>面包店的午后</h3>
+            <p>围绕一家小面包店展开的温暖短篇集，节奏舒缓，配图与食物描写细致，适合放松心情时阅读。</p>
+            <div class="card-meta"><span class="tag">短篇集</span><span>美食 / 日常</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="58">♥ 58</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="热血" data-name="铁甲远征队 热血冒险 机甲">
+          <div class="card-media">
+            <span class="badge">热血冒险</span>
+            <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=700&q=70" alt="铁甲远征队机甲热血漫画的战斗场面配色" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>铁甲远征队</h3>
+            <p>机甲与荒野设定结合的长篇冒险，战斗分镜干净利落，角色动机扎实，适合喜欢硬核动作题材的读者。</p>
+            <div class="card-meta"><span class="tag">连载中</span><span>机甲 / 冒险</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="143">♥ 143</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="恋爱" data-name="雨中的约定 恋爱日常 青春">
+          <div class="card-media">
+            <span class="badge">恋爱日常</span>
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=700&q=70" alt="雨中的约定青春恋爱漫画人物在雨中对话" loading="lazy">
+          </div>
+          <div class="card-body">
+            <h3>雨中的约定</h3>
+            <p>一段关于重逢与守候的青春恋曲，用大段留白与环境描写传达情绪，适合慢节奏阅读。</p>
+            <div class="card-meta"><span class="tag">已完结</span><span>青春 / 情感</span></div>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-count="87">♥ 87</button>
+              <button class="icon-btn save-btn">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>51漫画网cc羞sss 漫画资讯与作品解析</h2>
+        <p>围绕近期作品与阅读趋势，我们把值得关注的动态、题材观察与作品点评整理成短文，便于读者在快速浏览中掌握要点。</p>
+      </div>
+
+      <div class="news-layout">
+        <div class="news-list">
+          <article class="news-item">
+            <div>
+              <h3>冬季题材观察：治愈系短篇为何更受欢迎</h3>
+              <p>临近年底，节奏舒缓、情绪温和的短篇作品阅读量明显上升。它们通常以日常场景为载体，用少量篇幅完成情绪收束，适合碎片化时间阅读，也更容易被反复翻看。</p>
+            </div>
+            <time datetime="2026-12-01">2026-12-01</time>
+          </article>
+          <article class="news-item">
+            <div>
+              <h3>分镜节奏解析：紧张段落如何安排画面密度</h3>
+              <p>在悬疑与动作题材中，画面的疏密变化直接影响阅读感受。密度高的格子用于制造压迫感，大面积留白则用于停顿与回味，二者交替形成的呼吸感是阅读流畅度的关键。</p>
+            </div>
+            <time datetime="2026-11-27">2026-11-27</time>
+          </article>
+          <article class="news-item">
+            <div>
+              <h3>角色成长线写作：从动机到选择的递进方式</h3>
+              <p>少年成长题材的核心并非单纯的升级，而是角色在关键节点做出选择。动机是否清晰、选择是否有代价，往往决定了读者对成长线的认同程度。</p>
+            </div>
+            <time datetime="2026-11-22">2026-11-22</time>
+          </article>
+          <article class="news-item">
+            <div>
+              <h3>配色与情绪：低饱和画面在都市故事中的应用</h3>
+              <p>都市题材常用低饱和色调控制视觉压力，让人物与对白成为焦点。暖色点缀通常出现在情绪转折处，起到视觉提示的作用，帮助读者捕捉细微的情节变化。</p>
+            </div>
+            <time datetime="2026-11-18">2026-11-18</time>
+          </article>
+        </div>
+
+        <aside class="aside-card">
+          <h3>本周阅读热度榜</h3>
+          <ol class="rank">
+            <li><b>01</b>铁甲远征队 · 机甲冒险</li>
+            <li><b>02</b>星轨少年团 · 少年成长</li>
+            <li><b>03</b>雾港谜案录 · 城市推理</li>
+            <li><b>04</b>放学后的第七教室 · 校园日常</li>
+            <li><b>05</b>面包店的午后 · 治愈美食</li>
+            <li><b>06</b>雨中的约定 · 青春恋曲</li>
+          </ol>
+          <p style="margin-top:.9rem;font-size:.84rem;color:var(--ink-2)">榜单依据站内收藏与阅读停留时长综合生成，每周一更新。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="guide">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>在线阅读指南：从筛选到追读的四步法</h2>
+        <p>面对数量众多的作品，清晰的阅读路径比盲目尝试更节省时间。以下是51漫画网cc羞sss为读者整理的实用方法，适合新老读者参考。</p>
+      </div>
+      <div class="guide-grid">
+        <div class="guide-card">
+          <span class="num">1</span>
+          <h3>先定题材，再定篇幅</h3>
+          <p>明确想看的情绪类型，是热血、恋爱还是悬疑，再根据可支配时间选择短篇或长篇。题材与篇幅匹配，能显著减少中途弃读的情况。</p>
+        </div>
+        <div class="guide-card">
+          <span class="num">2</span>
+          <h3>用标签筛选缩小范围</h3>
+          <p>站内标签覆盖题材、节奏与画风三个维度。把两个标签叠加使用，通常能把候选范围压缩到十部以内，便于快速比较。</p>
+        </div>
+        <div class="guide-card">
+          <span class="num">3</span>
+          <h3>试读前三话判断节奏</h3>
+          <p>前三话往往确定了作品的叙事节奏与分镜风格。若在第三话仍无法进入状态，可以放心切换，避免时间成本累积。</p>
+        </div>
+        <div class="guide-card">
+          <span class="num">4</span>
+          <h3>收藏并记录阅读进度</h3>
+          <p>使用收藏功能建立个人追读清单，配合进度标记，可随时回到上次中断的位置，让长期追读变得轻松可控。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>常见问题解答</h2>
+        <p>以下问题来自读者反馈，覆盖使用方式、内容分类与阅读习惯等方面，点击标题即可展开查看。</p>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>51漫画网cc羞sss 主要提供什么内容？</summary>
+          <div class="faq-body">这是一个面向漫画爱好者的阅读导航与资讯品牌站，内容包括热门作品推荐、题材分类筛选、作品解析与阅读方法指导，帮助读者更高效地发现和追读感兴趣的作品。</div>
+        </details>
+        <details>
+          <summary>如何快速找到自己想看的漫画？</summary>
+          <div class="faq-body">可以先在热门推荐区点击题材标签缩小范围，再在搜索框中输入作品名称或关键词。两种方式可以叠加使用，结果会实时刷新，方便确认候选作品。</div>
+        </details>
+        <details>
+          <summary>点赞和收藏有什么区别？</summary>
+          <div class="faq-body">点赞用于表达对单部作品的喜好，数字会即时变化；收藏则更像个人书架，用于后续回看与整理追读清单。两者可以同时使用，互不影响。</div>
+        </details>
+        <details>
+          <summary>资讯与解析多久更新一次？</summary>
+          <div class="faq-body">资讯板块保持每日整理、每周汇总的节奏，热门榜单每周一更新一次。重要选题会补充更完整的解析文章，尽量覆盖不同题材读者的关注点。</div>
+        </details>
+        <details>
+          <summary>阅读顺序和追读顺序有推荐吗？</summary>
+          <div class="faq-body">建议先按题材试读前三话，确认节奏后再决定是否长期追读。连载作品可以从最新话向前翻阅，快速了解当前剧情走向，再决定是否补全前期内容。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="community" class="community">
+    <div class="wrap">
+      <div class="comm-grid">
+        <div>
+          <h2 style="margin:0 0 .6rem;font-size:clamp(1.25rem,2.3vw,1.65rem)">读者社区：分享你的追读清单</h2>
+          <p style="color:var(--ink-2);font-size:.95rem;margin:0">在51漫画网cc羞sss社区，读者可以分享近期推荐、记录追读心得，也可以把本站链接复制给朋友。我们鼓励理性讨论与友善交流，让每一部作品都能被认真对待。</p>
+        </div>
+        <div class="comm-panel">
+          <h3>参与方式</h3>
+          <p>复制站内链接分享给同好，或提交你近期关注的作品名称，我们会在下一期推荐中纳入参考。</p>
+          <div class="actions-row">
+            <button class="btn btn-primary" id="copyLinkBtn">复制本站链接</button>
+            <button class="btn btn-ghost" id="submitBtn">提交推荐作品</button>
+            <button class="btn btn-ghost" id="shareBtn">生成分享提示</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>51漫画网cc羞sss</h4>
+        <p>面向漫画爱好者的阅读导航与资讯品牌站，专注清晰结构、稳定浏览体验与有价值的作品解析。</p>
+      </div>
+      <div>
+        <h4>导航</h4>
+        <a href="#hot">热门推荐</a>
+        <a href="#news">漫画资讯</a>
+        <a href="#guide">阅读指南</a>
+        <a href="#faq">常见问题</a>
+      </div>
+      <div>
+        <h4>题材分类</h4>
+        <a href="#hot">热血冒险</a>
+        <a href="#hot">恋爱日常</a>
+        <a href="#hot">悬疑推理</a>
+        <a href="#hot">治愈生活</a>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <a href="#community">社区互动</a>
+        <a href="#faq">使用说明</a>
+        <a href="#top">回到顶部</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 51漫画网cc羞sss 品牌站 · 内容仅供阅读参考</span>
+      <span>更新日期：2026年12月3日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(navToggle&&mainNav){
+    navToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var toastTimer=null;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 标签筛选 + 搜索过滤
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var searchInput=document.getElementById('cardSearch');
+  var currentCat='all';
+  var emptyEl=null;
+
+  function applyFilter(){
+    var kw=(searchInput&&searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var cat=card.getAttribute('data-cat')||'';
+      var name=(card.getAttribute('data-name')||'')+' '+card.textContent.toLowerCase();
+      var okCat=(currentCat==='all'||cat===currentCat);
+      var okKw=(!kw||name.toLowerCase().indexOf(kw)>-1);
+      var show=okCat&&okKw;
+      card.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    if(visible===0){
+      if(!emptyEl){
+        emptyEl=document.createElement('div');
+        emptyEl.className='empty';
+        emptyEl.textContent='没有找到匹配的漫画，试着更换题材或关键词。';
+        document.getElementById('cardGrid').appendChild(emptyEl);
+      }
+    }else if(emptyEl){
+      emptyEl.remove();
+      emptyEl=null;
+    }
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentCat=chip.getAttribute('data-cat');
+      applyFilter();
+      showToast('已筛选：'+chip.textContent.trim());
+    });
+  });
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilter);
+  }
+
+  // 点赞 / 收藏
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.getAttribute('data-count'),10)||0;
+      btn.innerHTML=(liked?'♥ ':'♡ ')+(liked?base+1:base);
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      showToast(saved?'已加入收藏清单':'已取消收藏');
+    });
+  });
+
+  // 复制链接
+  var copyBtn=document.getElementById('copyLinkBtn');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=window.location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制，可粘贴分享');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('当前浏览器不支持自动复制，请手动复制链接');
+      }
+    });
+  }
+
+  // 提交推荐 / 分享提示
+  var submitBtn=document.getElementById('submitBtn');
+  if(submitBtn){
+    submitBtn.addEventListener('click',function(){
+      showToast('推荐入口已开启，感谢你的分享');
+    });
+  }
+  var shareBtn=document.getElementById('shareBtn');
+  if(shareBtn){
+    shareBtn.addEventListener('click',function(){
+      showToast('分享提示已生成，可发送给同好');
+    });
+  }
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"#website",
+      "name":"51漫画网cc羞sss",
+      "url":"https://example.com/",
+      "description":"51漫画网cc羞sss漫画阅读品牌站，提供热门在线漫画导航、二次元资讯解析、主题书单与社区互动。",
+      "inLanguage":"zh-CN",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":{"@type":"EntryPoint","urlTemplate":"https://example.com/?s={search_term_string}"},
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Brand",
+      "@id":"#brand",
+      "name":"51漫画网cc羞sss",
+      "description":"面向漫画爱好者的在线阅读导航与资讯品牌站，涵盖热血、恋爱、悬疑、治愈等题材。",
+      "areaServed":"CN"
+    },
+    {
+      "@type":"FAQPage",
+      "mainEntity":[
+        {
+          "@type":"Question",
+          "name":"51漫画网cc羞sss 主要提供什么内容？",
+          "acceptedAnswer":{"@type":"Answer","text":"这是一个面向漫画爱好者的阅读导航与资讯品牌站，内容包括热门作品推荐、题材分类筛选、作品解析与阅读方法指导。"}
+        },
+        {
+          "@type":"Question",
+          "name":"如何快速找到自己想看的漫画？",
+          "acceptedAnswer":{"@type":"Answer","text":"可以先在热门推荐区点击题材标签缩小范围，再在搜索框中输入作品名称或关键词，两种方式可以叠加使用。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
